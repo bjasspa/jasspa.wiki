@@ -55,3 +55,7 @@ following line into your `username.emf` file.
 ```
 
 More information can be found as said on the `define-help(2)` help page.
+
+Below you see an image which displays the resulting help page in the top window of a MicroEmacs session, and the documentation editing window at the bottom in a ME session using the Solarized Light theme.
+
+![](https://github.com/bjasspa/jasspa/raw/main/microemacs/graphics/ME24-pydoc-solarized-light.png)
