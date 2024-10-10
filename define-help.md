@@ -2,7 +2,7 @@
 
 The manual page `define-help(2)` which can be displayed in MicroEmacs for instance with the following keyboard sequence 
 
-Esc x help-item<ENTER>define-help<ENTER>
+Esc x help-item\<ENTER\>define-help\<ENTER\>
 
 explains the addition of help documentation to your own MicroEmacs macros. In principle any free text can be written within a define-help / !ehelp section. Since ME version 20240903 it is as well possible to use some Markdown formatting for the help page. IHere is an example taken from the [hkpydoc.emf](https://raw.githubusercontent.com/bjasspa/jasspa/refs/heads/main/microemacs/contribs/hkpydoc.emf) file (Please replace the triple quotes with triple backticks therein - triple quotes are here required to display Markdown markup within this Markdown based wiki):
 
