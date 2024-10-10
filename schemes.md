@@ -88,3 +88,7 @@ define-macro scheme-belafonte-day
 ```
 
 If you place these macros into your `USERNAME.emf` file you can execute them at any time. You can as well change the colors in the range 0-255 to adapt them to your personal preferences.
+
+Below an image of the editor session after executing the `scheme-artur` command.
+
+![](https://private-user-images.githubusercontent.com/75636/375233181-d698fb6e-a147-46b4-a69b-5872d68797a1.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3Mjg1Mzg3NzcsIm5iZiI6MTcyODUzODQ3NywicGF0aCI6Ii83NTYzNi8zNzUyMzMxODEtZDY5OGZiNmUtYTE0Ny00NmI0LWE2OWItNTg3MmQ2ODc5N2ExLnBuZz9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNDEwMTAlMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjQxMDEwVDA1MzQzN1omWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPTViYjczY2NmNzVjNzAxNjg0Y2Q3NmQ2YWRiZjk0M2RkYWE2MDljN2Q1M2Q2NzVjMjM0ZGE3Yzc1NmJiMDlkYTImWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0In0.zBqnDlhaoYwIe3WUHeZ62vPts3ZiGdRFUiEpDb-e1n8)
