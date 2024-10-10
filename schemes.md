@@ -18,4 +18,13 @@ To install this macro download the file [xrdb.emf](https://raw.githubusercontent
 
 After you executed the buffer `USERNAME.emf` (Esc x execute-buffer) the xrdb-scheme command should be available. Thereafter you need to downlod files from the [xrdb folder](https://github.com/mbadolato/iTerm2-Color-Schemes/tree/master/xrdb) and place them in a folder `~/.config/jasspa/themes` - please remove any spaces in the file names as they lead to trouble usually. After you then execute the xrdb-scheme command you can interactively select the themes which were placed within the folder.
 
- 
+Please note, that these xrdb-schemes can't be changed in the scheme-editor interface.
+
+### Editor scheme macros
+
+An other alternative might be to define a macro which loads the color definitions. Supported here are 21 colors which are using the Ayu Light and Dark schemes for the assignments of colors to certain display items. An color-scheme macro placed in your `USERNAME.emf` file could look like this.
+
+```
+
+
+```
