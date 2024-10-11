@@ -14,7 +14,7 @@ properly indexed. See below for a little guide on how to do this.
 
 First you should check if you have the tool _xfontsel_ available on your
 system. This is an useful tool to select fonts for core X11 applications. On Red Hat
-systems like Fedora or AlmaLinux this can be done usally like this:
+systems like Fedora or AlmaLinux this can be done usually like this:
 
 ```
 sudo dnf install xfontsel
@@ -41,28 +41,28 @@ sudo dnf install xorg-x11-fonts-ISO8859-15-* # iso-8859-15 fonts with Euro symbo
 And on Debian systems:
 
 ```
-sudo apt install xfonts-base xfonts-75dpi xfonts-100dpi xfnnts-100dpi-transcoded xfonts-75dpi-transcoded
+sudo apt install xfonts-base xfonts-75dpi xfonts-100dpi \
+   xfonts-100dpi-transcoded xfonts-75dpi-transcoded
 ```
 
 After you restart your  X-session  more X11  monospace  fonts like Courier and
 lucidatypewriter   should  be  available.   Both  should   support  the  basic
-(ISO-8859-1) and extended character sets (ISo-8859-9 and ISo-8859-15 etc).
+(ISO-8859-1) and some extended character sets (ISO-8859-9 and ISO-8859-15 etc).
 
 ## True Type fonts on X11
 
-Older X11  applications  need to index  for existing True Type fonts on the system
+Older X11  applications  need an index  for existing True Type fonts on the system
 before they can use them. For details have a look at the [FreeBSD manual](https://docs.freebsd.org/en/books/handbook/x11/#x-fonts)
 
 Some systems  provide  already such index, but most do not. For instance on my
 Fedora  system I have  True Type  fonts  like  "LiberationMono"  installed  in
-/usr/share/fonts by they might not showup in my font selection tool.
+/usr/share/fonts by they might not show-up in my `xfontsel` font selection tool.
 
-The  procedure  below  should work on Debian and Red Hat  systems. We link all
+The  procedure  below  should work on Debian and Red Hat based systems.So we link all
 True Type Fonts  which have the string Mono in their  filename  into the users
 `~/.local/share/fonts  folder`  and  then  update  the font  index  using  the
 mkfontscale   commands.   Afterwards   we  refresh   the  font  path  for  X11
-applications. 
-
+applications using the xset command we should have these fonts available for our X11 applications like MicroEmacs. 
 
 ```bash
 [[ -d ~/.local/share/fonts ]] || mkdir ~/.local/share/fonts
@@ -84,3 +84,6 @@ xset fp rehash
 
 In your X11 startup scripts or into an autostart entry.
 
+Obviously you can as well place TTF files of other Monospaced fonts into the `~/.local/share/fonts` folder, redo the mkfontscale/mkfontdir index and do a `xset fp rehash` again.
+
+Here is a list of 44 Monospaced Fonts on [Google Fonts](https://fonts.google.com/?classification=Monospace) where you can download TTF versions of them. I usually use only Regular or Medium and Bold versions of the fonts. Please note, that not all fonts work correctly using this approach. It seems as well that OTF fonts can't be used by this procedure. Fonts which seems to work are for instance Source Code Pro, Courier Prime, Chivo Mono, Ubuntu Mono or Fira Mono and Fira Code.
