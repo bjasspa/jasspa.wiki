@@ -7,3 +7,4 @@ Here you will find hints and tips for the MicroEmacs text editor.
 - [editor schemes](schemes) - how to use other editor schemes or how to create your own 
 - [myshell.emf](myshell) - extensions to default shell file-hook demonstrates how to extend an existing file-hook
 - [pydoc](pydoc) - macro command to display Python manual pages, illustrates as well how to install macros in your own user account
+- [shell-commands] - gives examples on how to use shell commands from within MicroEmacs
