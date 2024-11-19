@@ -17,3 +17,23 @@ define-macro insert-primary-selection
   global-bind-key "insert-primary-selection" "S-insert"
 !endif
 ```
+This is simple solution which has a 2048 byte limite for the variable content length and hardcodes the ISO conversion independent from the current character setting. Steve suggest a more general approach which has not these limitations. here his implementation:
+
+```
+define-macro insert-primary-selection
+  set-position "\x82"
+  !force 0 delete-buffer "*ips-tmp*"
+  0x40 pipe-shell-command "xclip -o -selection primary" "*ips-tmp*"
+  buffer-mode "view"
+  buffer-is-utf8 #l1
+  !iif #l1  4 change-buffer-charset "utf8" "display"
+  beginning-of-buffer
+  set-mark
+  end-of-buffer
+  !force backward-char
+  copy-region
+  goto-position "\x82"
+  !force 0 delete-buffer "*ips-tmp*"
+  yank
+!emacro
+```
