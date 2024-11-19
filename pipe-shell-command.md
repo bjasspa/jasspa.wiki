@@ -21,6 +21,10 @@ This is simple solution which has a 2048 byte limite for the variable content le
 
 ```
 define-macro insert-primary-selection
+  !if &seq &which "xclip" "ERROR"
+     ml-write "Error: xclip is not installed, please install!"
+     !return
+  endif  
   set-position "\x82"
   !force 0 delete-buffer "*ips-tmp*"
   0x40 pipe-shell-command "xclip -o -selection primary" "*ips-tmp*"
