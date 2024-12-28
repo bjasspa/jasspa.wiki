@@ -9,3 +9,15 @@ Here a list of BUGS and issues
 - abbreviation expansion not enabled in hk-fhook for Python and R (DONE)
 - fix initial mec FILENAME after installation not entering setup
 - edit user file not default in setup?
+
+Here a collection of links to bring UTF-8 somehow into ME:
+
+- [Torvalds uemacs test file](https://github.com/torvalds/uemacs/blob/master/UTF-8-demo.txt)
+- [Torvalds uemacs 2005](https://github.com/torvalds/uemacs/commit/f313bcf64a798d1b461f10c51227c94dbcff1225]
+- [Torvalds uemacs 2012(https://github.com/torvalds/uemacs/commit/0e9fc2be15b0926dfee08846c906cd3b2668878a)
+- [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/cee00b0efb86c583a10f478a1d7d5b4b5a530a88)
+- [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/8899ed4e1f076d6f3c400731992210513bb629d3)
+
+Read UTF-8, edit it as ISO8859-15 or Windows CP1252 and then save it back as UTF-8:
+
+- [Perplexity example](https://www.perplexity.ai/search/can-you-give-me-a-little-bit-o-zyWR77e6R92JZbSKivXJ5g)
