@@ -10,7 +10,7 @@ Here a list of BUGS and issues
 - fix initial mec FILENAME after installation not entering setup
 - edit user file not default in setup?
 
-### UTF-8
+### UTF-8 - uemacs
 
 __Here a collection of links to bring UTF-8 somehow into ME:__
 
@@ -22,6 +22,7 @@ __Here a collection of links to bring UTF-8 somehow into ME:__
 - [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/cee00b0efb86c583a10f478a1d7d5b4b5a530a88)
 - [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/8899ed4e1f076d6f3c400731992210513bb629d3)
 
+### UTF-8 - libiconv
 > Workaround reading and writing UTF-8 but working with 8bit encodings
 
 > Read UTF-8, edit it as ISO8859-15 or Windows CP1252 and then save it back as UTF-8:
