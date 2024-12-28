@@ -35,3 +35,4 @@ Libraries: [uchardet for encoding detection](https://www.freedesktop.org/wiki/So
 
 - [utf8.h](https://github.com/sheredom/utf8.h)
 - [anyascii](https://github.com/anyascii/anyascii?tab=readme-ov-file)
+- [tutf8e](https://github.com/nigels-com/tutf8e/tree/master)
