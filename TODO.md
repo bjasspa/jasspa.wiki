@@ -12,11 +12,15 @@ Here a list of BUGS and issues
 
 Here a collection of links to bring UTF-8 somehow into ME:
 
+### Uemacs 2005-2012 code Shifting from 7bit (Latin 1) to UTF8 encodings
+
 - [Torvalds uemacs test file](https://github.com/torvalds/uemacs/blob/master/UTF-8-demo.txt)
-- [Torvalds uemacs 2005](https://github.com/torvalds/uemacs/commit/f313bcf64a798d1b461f10c51227c94dbcff1225]
-- [Torvalds uemacs 2012(https://github.com/torvalds/uemacs/commit/0e9fc2be15b0926dfee08846c906cd3b2668878a)
+- [Torvalds uemacs 2005](https://github.com/torvalds/uemacs/commit/f313bcf64a798d1b461f10c51227c94dbcff1225)
+- [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/0e9fc2be15b0926dfee08846c906cd3b2668878a)
 - [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/cee00b0efb86c583a10f478a1d7d5b4b5a530a88)
 - [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/8899ed4e1f076d6f3c400731992210513bb629d3)
+
+### Workaround reading and writing UTF-8 but working with 8bit encodings
 
 Read UTF-8, edit it as ISO8859-15 or Windows CP1252 and then save it back as UTF-8:
 
