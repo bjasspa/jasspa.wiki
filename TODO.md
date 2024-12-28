@@ -31,4 +31,4 @@ __Here a collection of links to bring UTF-8 somehow into ME:__
 - [Perplexity example 1](https://www.perplexity.ai/search/how-can-i-use-the-libiconv-lib-sdyF_jwKRym2bx1QXhlSRQ)
 - [Perplexity example 2](https://www.perplexity.ai/search/can-you-give-me-a-little-bit-o-zyWR77e6R92JZbSKivXJ5g)
 
-Libraries: [uchardet](https://www.freedesktop.org/wiki/Software/uchardet/) and [libiconv](https://www.gnu.org/software/libiconv/)
+Libraries: [uchardet for encoding detection](https://www.freedesktop.org/wiki/Software/uchardet/) and [libiconv von encoding conversion](https://www.gnu.org/software/libiconv/)
