@@ -32,3 +32,5 @@ __Here a collection of links to bring UTF-8 somehow into ME:__
 - [Perplexity example 2](https://www.perplexity.ai/search/can-you-give-me-a-little-bit-o-zyWR77e6R92JZbSKivXJ5g)
 
 Libraries: [uchardet for encoding detection](https://www.freedesktop.org/wiki/Software/uchardet/) and [libiconv for encoding conversion](https://www.gnu.org/software/libiconv/)
+
+- [utf8.h](https://github.com/sheredom/utf8.h)
