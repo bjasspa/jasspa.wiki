@@ -23,9 +23,12 @@ __Here a collection of links to bring UTF-8 somehow into ME:__
 - [Torvalds uemacs 2012](https://github.com/torvalds/uemacs/commit/8899ed4e1f076d6f3c400731992210513bb629d3)
 
 ### UTF-8 - libiconv
+
 > Workaround reading and writing UTF-8 but working with 8bit encodings
 
 > Read UTF-8, edit it as ISO8859-15 or Windows CP1252 and then save it back as UTF-8:
 
 - [Perplexity example 1](https://www.perplexity.ai/search/how-can-i-use-the-libiconv-lib-sdyF_jwKRym2bx1QXhlSRQ)
 - [Perplexity example 2](https://www.perplexity.ai/search/can-you-give-me-a-little-bit-o-zyWR77e6R92JZbSKivXJ5g)
+
+Libraries: [uchardet](https://www.freedesktop.org/wiki/Software/uchardet/) and [libiconv](https://www.gnu.org/software/libiconv/)
