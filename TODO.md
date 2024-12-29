@@ -33,6 +33,9 @@ __Here a collection of links to bring UTF-8 somehow into ME:__
 
 Libraries: [uchardet for encoding detection](https://www.freedesktop.org/wiki/Software/uchardet/) and [libiconv for encoding conversion](https://www.gnu.org/software/libiconv/)
 
+### UTF-8 - other libs
+
 - [utf8.h](https://github.com/sheredom/utf8.h)
 - [anyascii](https://github.com/anyascii/anyascii?tab=readme-ov-file)
 - [tutf8e](https://github.com/nigels-com/tutf8e/tree/master)
+- [luit](https://en.wikipedia.org/wiki/Luit)
