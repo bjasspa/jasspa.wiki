@@ -1,12 +1,16 @@
 Here a list of possible additions and improvements
 
-- adding pydoc macro from contribs to core
+- mouse support terminal
+- OSC52 clipboard support in terminal
+- focus support of ME recognizing loss of focus
+- adding py-doc macro from contribs to core
 - insert-primary-selection - S-Insert to contribs with documentation
 - insert-secondary-selection- C-S-Insert - in the same way
 
 Here a list of BUGS and issues
 
 - abbreviation expansion not enabled in hk-fhook for Python and R (DONE)
+- r-format, r-lint and r-exec should check for file-hook before doing it
 - fix initial mec FILENAME after installation not entering setup
 - edit user file not default in setup?
 
