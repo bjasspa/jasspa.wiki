@@ -10,6 +10,11 @@ Here a list of BUGS and issues
 - fix initial mec FILENAME after installation not entering setup
 - edit user file not default in setup?
 
+### OSC52 - Terminal Copy and Paste 
+
+- [background](https://www.reddit.com/r/vim/comments/k1ydpn/a_guide_on_how_to_copy_text_from_anywhere/?rdt=53795)
+- [osc tool](https://github.com/theimpostor/osc)
+
 ### UTF-8 - uemacs
 
 __Here a collection of links to bring UTF-8 somehow into ME:__
