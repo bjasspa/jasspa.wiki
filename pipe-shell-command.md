@@ -17,6 +17,17 @@ define-macro insert-primary-selection
   global-bind-key "insert-primary-selection" "S-insert"
 !endif
 ```
+
+A sightly improved version uses the current character encoding (defaults to Windows-CP1252) instead of hard-coding the ISO8859-15 encoding.
+
+```
+define-macro insert-primary-selection
+  set-variable #l0 &reg &spr "/history/%s/char-set" %platform "CP1252"  set-variable #l0 &spr "%s" &rep &rep #l0 "iso" "ISO-" "cp" "CP"
+  0x400 pipe-shell-command &spr "xclip -o -selection primary | iconv -f UTF-8 -t %s" #l0 #l1
+  insert-string #l1
+!emacro
+```
+
 This is simple solution which has a 2048 byte limite for the variable content length and hardcodes the ISO conversion independent from the current character setting. Steve suggest a more general approach which has not these limitations. here his implementation:
 
 ```
