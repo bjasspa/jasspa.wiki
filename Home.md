@@ -14,3 +14,4 @@ Here you will find hints and tips for the MicroEmacs text editor.
 Project Maintenance
 
 - [TODO](TODO) - list
+- [ScratchPad](ScratchPad) - to play with Markdown
